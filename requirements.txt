@@ -1,0 +1,4 @@
+aiogram==3.15.0
+telethon==1.36.0
+py-tgcalls==2.2.2
+tgcrypto==1.2.5
